@@ -1,6 +1,6 @@
 [requires]
-arrow/21.0.0
-fmt/9.1.0
+arrow/22.0.0
+fmt/12.2.1
 
 [generators]
 CMakeDeps

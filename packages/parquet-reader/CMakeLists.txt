@@ -5,6 +5,13 @@ project(arrow-parquet-reader)
 
 set(NAPI_VERSION 6)
 
+if(WIN32 AND CMAKE_SYSTEM_PROCESSOR STREQUAL "ARM64")
+  # Avoid the xsimd NEON compile failure with MSVC on Windows ARM.
+  list(APPEND CONAN_INSTALL_ARGS
+       -o arrow/*:simd_level=disabled
+       -o arrow/*:runtime_simd_level=disabled)
+endif()
+
 find_package(Arrow REQUIRED CONFIG)
 find_package(fmt REQUIRED CONFIG)
 

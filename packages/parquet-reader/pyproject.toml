@@ -1,8 +1,8 @@
 [project]
 name = "parquet-reader-builder"
 version = '1.0.0'
-requires-python = ">=3.10"
+requires-python = ">=3.10,<3.15"
 dependencies = [
-    "cmake~=3.27.9",
-    "conan~=2.17.0",
+    "cmake>=4.2,<5",
+    "conan~=2.35.0",
 ]
