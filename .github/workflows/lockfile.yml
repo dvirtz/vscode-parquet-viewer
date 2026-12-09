@@ -15,7 +15,7 @@ on:
           # ARM processors
           - windows-11-arm
           - ubuntu-22.04-arm
-          - macos-14
+          - macos-15
 
 jobs:
   update-lockfile:
@@ -33,7 +33,7 @@ jobs:
       - name: Install Node.js
         uses: actions/setup-node@v4
         with:
-          node-version: 21
+          node-version: 22
           cache: npm
         env:
           npm_config_workspaces: false

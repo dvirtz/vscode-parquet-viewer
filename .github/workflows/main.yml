@@ -16,7 +16,7 @@ jobs:
           - macos-15-intel
           # ARM processors
           - ubuntu-22.04-arm
-          - macos-14
+          - macos-15
           - windows-11-arm
     env:
       CONAN_HOME: "${{ github.workspace }}/conan-cache"
@@ -30,7 +30,7 @@ jobs:
       - name: Install Node.js
         uses: actions/setup-node@v4
         with:
-          node-version: 23
+          node-version: 22
           cache: npm
         env:
           npm_config_workspaces: false
@@ -101,7 +101,7 @@ jobs:
       - name: Install Node.js
         uses: actions/setup-node@v4
         with:
-          node-version: 21
+          node-version: 22
           cache: npm
         env:
           npm_config_workspaces: false
