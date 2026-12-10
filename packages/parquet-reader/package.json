@@ -20,6 +20,6 @@
     "@types/unzipper": "^0.10.8",
     "@vscode/test-electron": "^2.3.5",
     "cmake-js": "^8.0.0",
-    "unzipper": "^0.10.14"
+    "unzipper": "^0.12.4"
   }
 }
