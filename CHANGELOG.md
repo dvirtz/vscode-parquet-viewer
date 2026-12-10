@@ -1,3 +1,23 @@
+## [3.1.2](https://github.com/dvirtz/vscode-parquet-viewer/compare/v3.1.1...v3.1.2) (2026-12-10)
+
+
+### Build and continuous integration
+
+* **deps-dev:** bump axios from 1.18.1 to 1.20.0 ([#202](https://github.com/dvirtz/vscode-parquet-viewer/issues/202)) ([805b843](https://github.com/dvirtz/vscode-parquet-viewer/commit/805b8432ffc30692b3f6cbf523e5dca55ff544ba))
+* **deps-dev:** bump follow-redirects from 1.16.0 to 1.16.1 ([#205](https://github.com/dvirtz/vscode-parquet-viewer/issues/205)) ([45081a9](https://github.com/dvirtz/vscode-parquet-viewer/commit/45081a9a194f9411aefc88bb1a4f9e30902476ad))
+* **deps-dev:** bump follow-redirects from 1.16.1 to 1.16.2 ([#207](https://github.com/dvirtz/vscode-parquet-viewer/issues/207)) ([08c92a8](https://github.com/dvirtz/vscode-parquet-viewer/commit/08c92a8091c5d3289c0b4b6fdde55ae05a5dd790))
+* **deps-dev:** bump handlebars from 4.7.9 to 4.7.10 ([#204](https://github.com/dvirtz/vscode-parquet-viewer/issues/204)) ([9fd4bb7](https://github.com/dvirtz/vscode-parquet-viewer/commit/9fd4bb75e683296418cdbbebb00eada61dcb9987))
+* **deps-dev:** bump js-yaml from 4.3.1 to 4.3.2 ([#201](https://github.com/dvirtz/vscode-parquet-viewer/issues/201)) ([6529432](https://github.com/dvirtz/vscode-parquet-viewer/commit/6529432899688ad9acbe8d89d9df1ad6498e962d))
+* **deps-dev:** bump qs from 6.15.2 to 6.17.1 ([#208](https://github.com/dvirtz/vscode-parquet-viewer/issues/208)) ([30a418f](https://github.com/dvirtz/vscode-parquet-viewer/commit/30a418f7f2359be9aa9767fe5a6375f4ea727cac))
+* **deps-dev:** bump shell-quote from 1.10.0 to 1.12.0 ([#203](https://github.com/dvirtz/vscode-parquet-viewer/issues/203)) ([366487e](https://github.com/dvirtz/vscode-parquet-viewer/commit/366487eef3a7de9b08490a51698feec0db29ae78))
+* update parquet-reader dependencies ([d4c9d4f](https://github.com/dvirtz/vscode-parquet-viewer/commit/d4c9d4fc139aa8b5c8459876180548efef4b2273))
+* update pipeline runners ([30d9fa8](https://github.com/dvirtz/vscode-parquet-viewer/commit/30d9fa80c1ef32a091e5377bda089785a0e2f40a))
+
+
+### General maintenance
+
+* update devcontainer configuration ([3c1e7a1](https://github.com/dvirtz/vscode-parquet-viewer/commit/3c1e7a16381c17c388671fca91a5548cf5b08a96))
+
 ## [3.1.1](https://github.com/dvirtz/vscode-parquet-viewer/compare/v3.1.0...v3.1.1) (2026-08-29)
 
 
